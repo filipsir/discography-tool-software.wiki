@@ -1,5 +1,5 @@
 # Nástroj pro verifikaci diskografických dat 
-Nový fonograf: naslouchejme zvuku historie. DG18P02OVV032
+Vytvoření Nástroje pro verifikaci diskografických dat (Národní diskografická databáze - původní název schválený MK ČR) bylo podpořeno z programu MK ČR NAKI II v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
 
 Softwarový nástroj umožňuje především automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravu koncovým uživatelem.
 
