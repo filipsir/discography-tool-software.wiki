@@ -44,7 +44,7 @@ Jedná se kompletní seznam polí použitá v rámci jednoho diskografického z�
 * Vlastník nahrávky
 * Dedikace
 
-
+<img width="1057" alt="Snímek obrazovky 2023-01-05 v 14 31 04" src="https://user-images.githubusercontent.com/8732899/213939462-c335280f-81d5-45d9-813d-279e326c39f1.png">
 
 Obr. 3. Detail diskografického záznamu v backend 
 
