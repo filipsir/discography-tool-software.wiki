@@ -1,0 +1,62 @@
+Nástroj pro verifikaci diskografických dat 
+Nový fonograf: naslouchejme zvuku historie. DG18P02OVV032
+
+# Software se skládá ze dvou základních funcionalit, a to z kompletnost záznamu a úprava záznamu.
+
+## funkcionalita - kompletnost záznamu
+Tato funkce softwarové aplikace je navržena tak, aby zkontrolovala kompletnost údajů v diskografickém záznamu pomocí naprogramované funkce getRecordDataFillPercentage. 
+Tato speciální funkce na základě automatického dotazu softwaru vrací výsledek dotazu formou hodnoty v procentech. Tato hodnota udává, z kolika procent jsou metadatové pole diskografického záznam vyplněné. 
+Příklad 1: pokud je záznam zcela vyplněný, funkce vrací hodnotu 100%. Pokud je záznam napůl vyplněný, funkce vrátí hodnotu 50%.
+
+Obr. 1. Ukázka diskografického záznamu
+
+
+Obr. 2. Detail funkcionalit softwaru - Kompletnost záznamu a Upravit záznam
+
+Kompletnost záznamu se hodnotí na základě toho, jaká procentuální část z celkového množství metadatových polí u diskografického záznamu má vyplněna vstupní data. Skript PHP funkce přistoupí následně k načtení všech polí z daného záznamu, získá jejich počet, v rámci hodnotícího cyklu zjistí zda jsou pole prázdná či vyplněná (viz niže Pole diskografického záznamu). Výsledkem je hodnota např. 10 vyplněných polí z celku.
+Následně je daný výsledek zpracován skrze výpočet do podoby procentuálního výsledku. Celý tento proces je opakován vždy při načtení detailu záznamu, díky tomu je zaručena aktuálnost tohoto údaje.
+
+Pole diskografického záznamu
+Jedná se kompletní seznam polí použitá v rámci jednoho diskografického záznamu obsahující jak popisná a administrativní metadata, tak i případně související soubory (obrázky, zvukové soubory). Níže jsou vypsané názvy polí:
+ 
+* Název záznamu
+* Podtitul
+* Žánr
+* Matriční číslo
+* Objednací číslo
+* Label
+* Reedice
+* Typ nosiče
+* Fyzické parametry
+* Místo vydání
+* Datum vydání
+* Autor
+* Hudba
+* Dirigent
+* Interpret
+* Nástroje/hlasy
+* Těleso
+* Poznámka
+
+* Audio soubor
+* Obrázek etikety
+* Vlastník nahrávky
+* Dedikace
+
+
+
+
+Obr. 3. Detail diskografického záznamu v backend 
+
+## funkcionalita - úprava záznamu
+Návrh editace záznamů je řešen pomocí několika souvisejících modulů, kdy na počátku procesu se po kliknutí na tlačítko „upravit záznam“ zobrazí vyplněný diskografických záznam v podobě nového okna.
+V tom jsou na začátku textové kolonky pro identifikaci osoby, v našem případě navrhovatele úprav – jméno navrhovatele a jeho e-mailovou adresu. Dále jsou zobrazena všechna pole diskografického záznamu a jejich hodnoty, které jsou již do databáze importovány.
+Navrhovatel úpravy tak může jednoduše doplnit chybějící metadata či přímo změnit ta, která jsou již předvyplněná. Stejně tak může přidat obrazovou dokumentaci v podobě etikety gramofonové desky.
+
+
+Obr. 4. Detail úpravy záznamu 
+
+Po odeslání je správce webu notifikován e-mailem o návrhu úpravy, přičemž přímo v textu zprávy má k dispozici veškeré vyplněné údaje.
+Kromě toho vyplněný požadavek na úpravu se propíše do databáze záznamů. Zde je ve stavu „koncept“, což zajišťuje dva důležité aspekty správy aplikace – tj. záznam není vidět veřejně a správce má možnost vyfiltrovat záznamy pro následnou práci.
+Správce si tak vyfiltruje všechny koncepty a ty následně může v případě nevyhovujících nebo nežádoucích návrhů smazat. Pokud návrh vyžaduje dílčí úpravy, tak správce může jednotlivé záznamy klasickou cestou editovat a následně je zveřejnit.
+
