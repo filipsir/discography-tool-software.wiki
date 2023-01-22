@@ -53,6 +53,8 @@ Návrh editace záznamů je řešen pomocí několika souvisejících modulů, k
 Okno obsahuje na začátku textové kolonky pro identifikaci navrhovatele úprav (jméno navrhovatele a jeho e-mailovou adresu). Dále jsou zobrazena všechna pole diskografického záznamu a jejich hodnoty, které jsou již do databáze importovány.
 Navrhovatel úpravy tak může jednoduše doplnit chybějící metadata či přímo změnit ta, která jsou již předvyplněná. Stejně tak může přidat obrazovou dokumentaci v podobě etikety gramofonové desky.
 
+<img width="641" alt="Snímek obrazovky 2023-01-05 v 14 50 47" src="https://user-images.githubusercontent.com/8732899/213939542-e4d2f308-03bb-4029-8af1-7cb478d7ccaa.png">
+<img width="641" alt="Snímek obrazovky 2023-01-05 v 14 50 55" src="https://user-images.githubusercontent.com/8732899/213939545-4b33ccd0-3802-4a7c-88ed-3a1ef94a5df6.png">
 
 Obr. 4. Detail úpravy záznamu 
 
