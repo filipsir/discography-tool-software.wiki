@@ -5,7 +5,7 @@ Je využitelný pro správce sbírek fonografických válečků a standardních 
 
 Popis funkčnosti/manuál jsou součástí wiki - viz položka v pravém menu.
 
-Nástroj pro verifikaci diskografických dat je volně dostupný pod licenci GNU GPL v3. http://www.gnu.org/licenses/gpl-3.0.en.htm ().
+Nástroj pro verifikaci diskografických dat je volně dostupný pod licenci GNU GPL v3. http://www.gnu.org/licenses/gpl-3.0.en.htm.
 
 Vytvoření Nástroje pro verifikaci diskografických dat (Národní diskografická databáze - původní název schválený MK ČR) bylo podpořeno z programu MK ČR NAKI II v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
 
