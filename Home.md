@@ -12,6 +12,8 @@ Vytvoření Nástroje pro verifikaci diskografických dat (Národní diskografic
 
 Software releases:
 
-BackEnd : 
+BackEnd :
+ 
 FrontEnd : 
+
 Vyvinutý software je aplikován na portále Diskografická databáze http://diskografie.nm.cz/, kde je možné funkcionalitu testovat na reálných datech.
