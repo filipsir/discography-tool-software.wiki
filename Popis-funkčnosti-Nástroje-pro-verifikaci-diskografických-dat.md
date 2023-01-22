@@ -8,9 +8,10 @@ Tato funkce softwarové aplikace je navržena tak, aby zkontrolovala kompletnost
 Tato speciální funkce na základě automatického dotazu softwaru vrací výsledek dotazu formou hodnoty v procentech. Tato hodnota udává, z kolika procent jsou metadatová pole diskografického záznam vyplněna. 
 Příklad 1: pokud je záznam zcela vyplněný, funkce vrací hodnotu 100%. Pokud je záznam napůl vyplněný, funkce vrátí hodnotu 50%.
 
+<img width="375" alt="Snímek obrazovky 2023-01-22 v 21 42 28" src="https://user-images.githubusercontent.com/8732899/213939389-a939c376-81f5-4bd0-bbd1-3dcfd50c4e8a.png">
 Obr. 1. Ukázka diskografického záznamu
 
-
+<img width="1250" alt="Snímek obrazovky 2023-01-22 v 21 42 04" src="https://user-images.githubusercontent.com/8732899/213939388-fc178d65-2520-40bf-bbd4-cd665e6aeed3.png">
 Obr. 2. Detail funkčnosti softwaru - Kompletnost záznamu a Upravit záznam
 
 Kompletnost záznamu se hodnotí na základě toho, jaká procentuální část z celkového množství metadatových polí u diskografického záznamu má vyplněna vstupní data. Skript PHP funkce přistoupí následně k načtení všech polí z daného záznamu, získá jejich počet, v rámci hodnotícího cyklu zjistí zda jsou pole prázdná či vyplněná (viz niže Pole diskografického záznamu). Výsledkem je hodnota např. 10 vyplněných polí z celku.
