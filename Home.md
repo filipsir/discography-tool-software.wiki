@@ -1,8 +1,7 @@
 Nástroj pro verifikaci diskografických dat
 
-Jedná se o univerzální nástroj pro verifikaci diskografických dat - software, který je zakomponovaný prostřednictvím zdrojového kódu do portálu Diskografická databáze. Samotný nástroj je nezávislou komponentou.
-
-Softwarový nástroj umožňující automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravy koncovým uživatelem. Vyvinutý software je aplikován na portále Diskografická databáze, kde je možné funkcionalitu testovat na vytvořených či importovaných diskografických datech (popisná metadata o nahrávkách daného vydavatelství).
+Softwarový nástroj umožňuje automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravy koncovým uživatelem. 
+Je využitelný pro správce sbírek fonografických válečků a standardních gramofonových desek se zaměřením na bohemikální původ nahrávek na různých etiketách v první polovině 20. století. Použití se váže především k možnostem kontroly, dohledání datace vzniku nahrávek či dalším informacím v podobě popisných dat.
 
 Popis funkčnosti/manuál jsou součástí wiki - viz položka v pravém menu.
 
