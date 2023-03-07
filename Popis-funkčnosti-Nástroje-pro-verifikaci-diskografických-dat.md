@@ -9,10 +9,6 @@ Tato speciální funkce na základě automatického dotazu softwaru vrací výsl
  
 Příklad 1: pokud je záznam zcela vyplněný, funkce vrací hodnotu 100%. Pokud je záznam napůl vyplněný, funkce vrátí hodnotu 50%.
 
-<img width="1250" alt="Snímek obrazovky 2023-01-22 v 21 42 04" src="https://user-images.githubusercontent.com/8732899/213939388-fc178d65-2520-40bf-bbd4-cd665e6aeed3.png">
-
-Obr. 1. Ukázka diskografického záznamu
-
 <img width="375" alt="Snímek obrazovky 2023-01-22 v 21 42 28" src="https://user-images.githubusercontent.com/8732899/213939389-a939c376-81f5-4bd0-bbd1-3dcfd50c4e8a.png">
 
 Obr. 2. Detail funkčnosti softwaru - Kompletnost záznamu a Upravit záznam
