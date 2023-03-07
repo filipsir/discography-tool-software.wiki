@@ -1,0 +1,2 @@
+<img width="1250" alt="Snímek obrazovky 2023-01-22 v 21 42 04" src="https://user-images.githubusercontent.com/8732899/213939388-fc178d65-2520-40bf-bbd4-cd665e6aeed3.png"> 
+Obr. 1. Ukázka diskografického záznamu
