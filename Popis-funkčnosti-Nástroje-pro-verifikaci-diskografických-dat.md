@@ -1,11 +1,11 @@
 # Nástroj pro verifikaci diskografických dat 
-Vytvoření Nástroje pro verifikaci diskografických dat (Národní diskografická databáze - původní název schválený MK ČR) bylo podpořeno z programu MK ČR NAKI II v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
+Vytvoření softwaru Nástroj pro verifikaci diskografických dat (Národní diskografická databáze - původní název schválený MK ČR) bylo podpořeno z programu MK ČR NAKI II v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
 
-Softwarový nástroj umožňuje především automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravu koncovým uživatelem.
+Softwarový nástroj umožňuje automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravu.
 
 ## Kompletnost záznamu
-Tato funkce softwarové aplikace je navržena tak, aby zkontrolovala kompletnost údajů v diskografickém záznamu pomocí naprogramované funkce getRecordDataFillPercentage. 
-Tato speciální funkce na základě automatického dotazu softwaru vrací výsledek dotazu formou hodnoty v procentech. Tato hodnota udává, z kolika procent jsou metadatová pole diskografického záznam vyplněna. 
+Tato funkce softwaru je navržena tak, aby zkontrolovala kompletnost údajů v diskografickém záznamu pomocí naprogramované funkce getRecordDataFillPercentage. 
+Tato speciální funkce na základě automatického dotazu softwaru vrací výsledek dotazu formou hodnoty v procentech. Tato hodnota udává, z kolika procent jsou metadatové pole diskografického záznam vyplněné. Kompletním záznamem se myslí vyplněná všechna pole v rámci samotného záznamu viz 2.1.1.1. Pole diskografického záznamu. 
 Příklad 1: pokud je záznam zcela vyplněný, funkce vrací hodnotu 100%. Pokud je záznam napůl vyplněný, funkce vrátí hodnotu 50%.
 
 <img width="1250" alt="Snímek obrazovky 2023-01-22 v 21 42 04" src="https://user-images.githubusercontent.com/8732899/213939388-fc178d65-2520-40bf-bbd4-cd665e6aeed3.png">
