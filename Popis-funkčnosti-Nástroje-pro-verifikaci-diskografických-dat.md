@@ -3,7 +3,7 @@ Vytvoření softwaru Nástroj pro verifikaci diskografických dat (Národní dis
 
 Softwarový nástroj umožňuje automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravu.
 
-## Kompletnost záznamu
+## Funkcionalita - Kompletnost záznamu
 Tato funkce softwaru je navržena tak, aby zkontrolovala kompletnost údajů v diskografickém záznamu pomocí naprogramované funkce getRecordDataFillPercentage. 
 Tato speciální funkce na základě automatického dotazu softwaru vrací výsledek dotazu formou hodnoty v procentech. Tato hodnota udává, z kolika procent jsou metadatové pole diskografického záznam vyplněné. Kompletním záznamem se myslí vyplněná všechna pole v rámci samotného záznamu viz 2.1.1.1. Pole diskografického záznamu.
  
@@ -50,7 +50,7 @@ Jedná se základní seznam polí použitých v rámci jednoho diskografického 
 
 Obr. 3. Detail diskografického záznamu v backend 
 
-## 2.2.2. Funkcionalita - Úprava záznamu
+## Funkcionalita - Úprava záznamu
 Návrh editace záznamů je řešen pomocí několika souvisejících modulů, kdy na počátku procesu se po kliknutí na tlačítko „upravit záznam“ zobrazí vyplněný diskografických záznam v podobě nového okna.
 V tom jsou na začátku textové kolonky pro identifikaci osoby, v našem případě navrhovatele úprav – jméno navrhovatele a jeho e-mailovou adresu. Dále jsou zobrazena všechna pole diskografického záznamu a jejich hodnoty, které jsou již do databáze importovány.
 Navrhovatel úpravy tak může jednoduše doplnit chybějící metadata či přímo změnit ta, která jsou již předvyplněná. Stejně tak může přidat obrazovou dokumentaci v podobě etikety gramofonové desky.
