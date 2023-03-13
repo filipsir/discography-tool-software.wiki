@@ -1,7 +1,7 @@
-# Nástroj pro verifikaci diskografických dat 
-Vytvoření softwaru Nástroj pro verifikaci diskografických dat (Národní diskografická databáze - původní název schválený MK ČR) bylo podpořeno z programu MK ČR NAKI II v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
+# Software pro validaci diskografických záznamů 
+Vytvoření softwaru (Národní diskografická databáze - původní název schválený MK ČR) bylo podpořeno z programu MK ČR NAKI II v rámci realizace projektu „Nový fonograf: naslouchejme zvuku historie“ (DG18P02OVV032).
 
-Softwarový nástroj umožňuje automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravu.
+Softwarove umožňuje automatickou kontrolu kompletnosti diskografického záznamu a jeho online opravu.
 
 ## Funkcionalita - Kompletnost záznamu
 Tato funkce softwaru je navržena tak, aby zkontrolovala kompletnost údajů v diskografickém záznamu pomocí naprogramované funkce getRecordDataFillPercentage. 
